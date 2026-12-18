@@ -1,0 +1,12 @@
+{
+  "name": "hangerplayz",
+  "version": "2.0.0",
+  "private": true,
+  "description": "HangerPlayz creator-support website with verified-supporter backend",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node server/server.js",
+    "reset-admin": "node server/server.js --reset-admin-password",
+    "test": "node tests/test-logic.js && node --test tests/server.test.js"
+  }
+}
